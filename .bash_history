@@ -96,3 +96,15 @@ sudo systemctl start nginx
 sudo systemctl enable nginx
 sudo journalctl -u nginx --since "5 minutes ago" > /tmp/nginx_recent_logs.txt
 cat /tmp/nginx_recent_logs.txt 
+ls
+cd /tmp
+ls
+cd ,
+cd .
+cd ..
+cd .. 
+cd ~
+ls
+git push
+git push -u origin main
+git push -u origin master 

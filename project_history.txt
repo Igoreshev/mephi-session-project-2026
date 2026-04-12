@@ -1,0 +1,192 @@
+    1  ls
+    2  rm file
+    3  ls 
+    4  touch file
+    5  ls 
+    6  mv file file1
+    7  ls
+    8  nano file1
+    9  rm file1
+   10  sudo nmcli con mod enp0s3 ipv4.addresses 192.168.1.100/24
+   11  sudo nmcli con mod enp0s3 ipv4.gateway 192.168.1.1
+   12  sudo nmcli con mod enp0s3 ipv4.dns "8.8.8.8"
+   13  sudo nmcli con up enp0s3
+   14  ip a
+   15  ping 8.8.8.8
+   16  ip route
+   17  ping 198.168.1.1
+   18  hostnamectl set-hostname mephi-2026.domain.local
+   19  sudo hostnamectl set-hostname mephi-2026.domain.local
+   20  ping -c 8.8.8.8
+   21  ping -c 4 8.8.8.8
+   22  ping 192.168.1.1
+   23  ping -c 4 192.168.1.1
+   24  sudo nmcli con down enp0s3
+   25  sudo nmcli con up enp0s3
+   26  ip route
+   27  pwd
+   28  ping 8.8.8.8
+   29  nmcli device status 
+   30  ls
+   31  ip route
+   32  sudo nmsli con mod enp0s3 ipv4.addresses 192.168.1.100/24
+   33  sudo nmsli con mod enp0s3 ipv4.gateway 192.168.1.1
+   34  sudo nmcli con mod enp0s3 ipv4.addresses 192.168.1.100/24
+   35  sudo nmcli con mod enp0s3 ipv4.gateway 192.168.1.1
+   36  sudo nmcli con mod enp0s3 ipv4.dns "8.8.8.8"
+   37  sudo nmcli con mod enp0s3 ipv4.method manual
+   38  sudo nmcli con up enp0s3
+   39  ip a
+   40  sudo hostnamectl set-hostname mephi-2026.domain.local
+   41  hostmamectl
+   42  hostnamectl 
+   43  ping 192.168.1.1
+   44  ping 8.8.8.8
+   45  ip route 
+   46  nmcli device status
+   47  ip addr
+   48  ping 8.8.8.8
+   49  sudo nmcli con add type ethernet con-name internet ifname enp0s8
+   50  sudo nmcli con up internet 
+   51  ip addt
+   52  ip addr
+   53  ping -c 4 8.8.8.8
+   54  ping -c 4 google.com
+   55  sudo nmcli con mod enp0s3 ipv4.route-metric 200
+   56  sudo nmcli con mod internet ipv4.route-metric 50
+   57  sudo nmcli con up enp0s3 && sudo nmcli con up internet 
+   58  ping 8.8.8.8
+   59  ping -c 4 google.com
+   60  ping -c 4 8.8.8.8
+   61  ping -c 4 8.8.8.8 > /tmp/network_check.txt
+   62  ping -c 4 192.168.1.1
+   63  ping -c 4 192.168.1.1 >> /tmp/network_check.txt 
+   64  ls 
+   65  cat /tmp/network_check.txt 
+   66  sudo dnf update -y
+   67  sudo dnf install nginx tcpdump libcap-ng-utils -y
+   68  nginx -v
+   69  tcpdump --version 
+   70  getcap --ver
+   71  getcap --version
+   72  getcap -v
+   73  sudo dnf install dnf-plugins-core
+   74  sudo dnf download tcpdump -y --downloaddir=/tmp
+   75  sudo dnf download tcpdump -y
+   76  sudo rpm -ivh /tmp/tcpdump-*.rpm
+   77  sudo dnf download tcpdump --downloaddir=/tmp
+   78  sudo dnf download tcpdump --destdir /tmp
+   79  sudo rpm -ivh /tmp/tcpdump-*.rpm
+   80  rpm -q tcpdump 
+   81  sudo lsblk
+   82  sudo fdisk /dev/sda
+   83  lsblk
+   84  sudo fdisk /dev/sdb
+   85  sudo mkfs.ext4 -L MEPHI_DATA /dev/sdb1
+   86  sudo mkdir -p /data/mephi-web
+   87  sudo nano /etc/fstab 
+   88  sudo dnf install nano -y
+   89  sudo nano /etc/fstab 
+   90  sudo mount -a
+   91  sudo systemctl daemon-reload
+   92  sudo mount -a
+   93  df -h | grep mephi
+   94  sudo dnf install nginx -y
+   95  sudo systemctl start nginx
+   96  sudo systemctl enable nginx
+   97  sudo journalctl -u nginx --since "5 minutes ago" > /tmp/nginx_recent_logs.txt
+   98  cat /tmp/nginx_recent_logs.txt 
+   99  ls
+  100  cd /tmp
+  101  ls
+  102  cd ,
+  103  cd .
+  104  cd ..
+  105  cd .. 
+  106  cd ~
+  107  ls
+  108  git push
+  109  git push -u origin main
+  110  git push -u origin master 
+  111  ls
+  112  ip a
+  113  hostname
+  114  systemd-resolve
+  115  systemd-resolve --status
+  116  ip route show
+  117  sudo nmcli connection modify enp0s3 ipv4.route-metric 10 && sudo nmcli connection up enp0s3
+  118  ip route show
+  119  ip route show 8.8.8.8
+  120  ping -c 4 8.8.8.8
+  121  ping -c 4 192.168.1.1
+  122  sudo nmcli device connect enp0s8
+  123  ping -c 4 8.8.8.8
+  124  ping -c 192.168.1.1
+  125  ping -c 4 192.168.1.1
+  126  sudo nmcli device connect enp0s8
+  127  sudo nmcli connection modify enp0s8 ipv4.route-metric 10
+  128  nmcli connection show
+  129  sudo nmcli connection modify ipv4.route-metric 10
+  130  sudo nmcli connection modify internet ipv4.route-metric 10
+  131  sudo nmcli connection up internet 
+  132  ping -c 4 8.8.8.8
+  133  ping -c 4 8.8.8.8 > /tmp/network_check.txt
+  134  ping -c 4 192.168.1.1
+  135  ping -c 192.168.1.1 >> /tmp/network_check.txt 
+  136  ping -c 4 192.168.1.1 >> /tmp/network_check.txt 
+  137  cat /tmp/network_check.txt 
+  138  rpm -qa | grep -E "nginx|tcpdump|libcap-ng"
+  139  systemctl status ngnix
+  140  systemctl status nginx
+  141  lsdlk -f
+  142  lsblk -f
+  143  cat /tmp/nginx_recent_logs.txt
+  144  sudo systemctl enable -now nginx
+  145  sudo systemctl enable --now nginx
+  146  journalctl -u --since "5 minutes ago" > /tmp/nginx_recent_logs.txt
+  147  journalctl -u --since "-5m" > /tmp/nginx_recent_logs.txt
+  148  journalctl -u --since "5 min ago" > /tmp/nginx_recent_logs.txt
+  149  journalctl -u nginx --since "5 minutes ago" > /tmp/nginx_recent_logs.txt
+  150  cat /tmp/nginx_recent_logs.txt
+  151  sudo systemctl restart nginx
+  152  journalctl -u nginx --since "5 minutes ago" > /tmp/nginx_recent_logs.txt
+  153  cat /tmp/nginx_recent_logs.txt
+  154  ls -ld /data/mephi-web
+  155  ls -Zd /data/mephi-web
+  156  sudo -u mephi-admin tcpdump --help
+  157  curl http://localhost
+  158  curl http://192.168.1.100
+  159  ls
+  160  cat /txt/network_check.txt
+  161  cat /tmp/network_check.txt
+  162  ls
+  163  car network_check.txt 
+  164  cat network_check.txt 
+  165  rm network_check.txt 
+  166  ls
+  167  cat /tmp/network_check.txt 
+  168  rm nginx_recent_logs.txt 
+  169  ls
+  170  cat fstab.txt 
+  171  ping -c 4 192.168.1.1 > ~/network_check.txt
+  172  ping -c 4 8.8.8.8 > ~/network_check.txt
+  173  journalctl -u nginx --since "5 minutes ago" > ~/nginx_recent_logs.txt
+  174  cat  ~/nginx_recent_logs.txt
+  175  sudo systemctl restart nginx
+  176  journalctl -u nginx --since "5 minutes ago" > ~/nginx_recent_logs.txt
+  177  cat  ~/nginx_recent_logs.txt
+  178  cat ~/fstab.txt 
+  179  car ~/selinux_status.txt 
+  180  cat ~/selinux_status.txt 
+  181  cat ~/file_contexts.txt 
+  182  ls
+  183  cat tspdump_capabilities.txt 
+  184  cat permissions.txt 
+  185  cat users_groups.txt 
+  186  ls
+  187  getent group mephi-devs >> ~/users_groups.txt 
+  188  cat users_groups.txt 
+  189  curl -s http://192.168.1.100 > ~/curl_output/txt
+  190  curl -s http://192.168.1.100 > ~/curl_output.txt
+  191  cat ~/curl_output.txt
+  192  history > ~/project_history.txt
